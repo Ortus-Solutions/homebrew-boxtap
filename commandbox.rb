@@ -6,8 +6,8 @@ class Commandbox < Formula
   license "Apache-2.0"
 
   head do
-    url "https://downloads.ortussolutions.com/ortussolutions/commandbox/6.4.0-alpha/commandbox-bin-6.4.0-alpha.zip?build=00889"
-    sha256 "7dbf2f8fc649c0b009e88863b9eea8640d0e9795f9cc0d0f1723c006ab87afaa"
+    url "https://downloads.ortussolutions.com/ortussolutions/commandbox/7.0.24-rc.7/commandbox-bin-7.0.24-rc.7.zip?build=00035"
+    sha256 "07f4b01d9de468cb4cde527ecd1681ce32b88f27b8ee56a1b1e3c6178e1244c7"
   end
 
   livecheck do
