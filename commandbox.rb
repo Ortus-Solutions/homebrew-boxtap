@@ -7,7 +7,7 @@ class Commandbox < Formula
 
   head do
     url "https://downloads.ortussolutions.com/ortussolutions/commandbox/7.0.24-rc.7/commandbox-bin-7.0.24-rc.7.zip?build=00035"
-    sha256 "7b78ba71d4e82c67e63b125c51215cbeffa56777a97c12a1afe6a0ccb38d8acb"
+    sha256 "e78c0a2ac0a3b8c5fcc24074e3225e27972ac918e86362e9ba7a72b6dc52ccd2"
   end
 
   livecheck do
